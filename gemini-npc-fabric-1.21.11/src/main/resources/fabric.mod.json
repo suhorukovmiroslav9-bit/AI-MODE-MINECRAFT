@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "gemininpc",
+  "version": "${version}",
+  "name": "Gemini AI Companion",
+  "description": "Play Minecraft survival with Gemini as a real AI NPC companion that talks, picks up tools, mines resources, fights mobs, and helps you survive.",
+  "authors": [
+    "Obino4ek"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.gemininpc.GeminiNpcMod"
+    ],
+    "client": [
+      "com.gemininpc.GeminiNpcClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
